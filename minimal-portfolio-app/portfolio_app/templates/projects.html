@@ -1,0 +1,98 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1 class="text-3xl font-semibold tracking-tight">Projects</h1>
+<p class="mt-4 text-neutral-600 dark:text-neutral-400">Plugins and themes published on WordPress.org.</p>
+<div class="mt-6 flex gap-2" id="filters">
+    <button data-f="all"
+        class="f px-3 py-1.5 rounded-lg text-sm bg-neutral-900 text-white dark:bg-white dark:text-neutral-900">All</button>
+    <button data-f="plugin"
+        class="f px-3 py-1.5 rounded-lg text-sm border border-neutral-300 dark:border-neutral-700">Plugins</button>
+    <button data-f="theme"
+        class="f px-3 py-1.5 rounded-lg text-sm border border-neutral-300 dark:border-neutral-700">Themes</button>
+</div>
+<div id="grid" class="mt-6 grid sm:grid-cols-2 gap-4"><a
+        href="https://wordpress.org/plugins/all-in-one-wp-sticky-anything/" target="_blank" rel="noopener"
+        data-kind="plugin"
+        class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 flex gap-4 p-5 hover:-translate-y-0.5 hover:border-neutral-400 dark:hover:border-neutral-600 transition">
+        <img src="https://ps.w.org/all-in-one-wp-sticky-anything/assets/icon-256x256.jpg" alt="" loading="lazy"
+            onerror="this.style.visibility='hidden'"
+            class="w-12 h-12 rounded-lg object-cover shrink-0 bg-neutral-100 dark:bg-neutral-800">
+        <div>
+            <div class="text-xs uppercase tracking-wide text-neutral-500">plugin</div>
+            <h3 class="font-medium">All-in-One Sticky Anything</h3>
+            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">Click to call, fixed widget, sticky header,
+                menu and sidebar.</p>
+            <p class="mt-2 text-xs text-neutral-500">1,000+ installs · 4.9★</p>
+        </div>
+    </a><a href="https://wordpress.org/plugins/ultimate-3d-testimonial-slider/" target="_blank" rel="noopener"
+        data-kind="plugin"
+        class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 flex gap-4 p-5 hover:-translate-y-0.5 hover:border-neutral-400 dark:hover:border-neutral-600 transition">
+        <img src="https://ps.w.org/ultimate-3d-testimonial-slider/assets/icon.svg" alt="" loading="lazy"
+            onerror="this.style.visibility='hidden'"
+            class="w-12 h-12 rounded-lg object-cover shrink-0 bg-neutral-100 dark:bg-neutral-800">
+        <div>
+            <div class="text-xs uppercase tracking-wide text-neutral-500">plugin</div>
+            <h3 class="font-medium">Ultimate 3D Testimonial Slider</h3>
+            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">Testimonial slider, list and grid layouts.
+            </p>
+            <p class="mt-2 text-xs text-neutral-500">30+ installs</p>
+        </div>
+    </a><a href="https://wordpress.org/plugins/all-in-one-wp-preloader/" target="_blank" rel="noopener"
+        data-kind="plugin"
+        class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 flex gap-4 p-5 hover:-translate-y-0.5 hover:border-neutral-400 dark:hover:border-neutral-600 transition">
+        <img src="https://ps.w.org/all-in-one-wp-preloader/assets/icon-256x256.png" alt="" loading="lazy"
+            onerror="this.style.visibility='hidden'"
+            class="w-12 h-12 rounded-lg object-cover shrink-0 bg-neutral-100 dark:bg-neutral-800">
+        <div>
+            <div class="text-xs uppercase tracking-wide text-neutral-500">plugin</div>
+            <h3 class="font-medium">All-in-One WP Preloader</h3>
+            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">A simple preloader for WordPress sites.</p>
+            <p class="mt-2 text-xs text-neutral-500">10+ installs</p>
+        </div>
+    </a><a href="https://wordpress.org/plugins/edituno-live-frontend-block-editor/" target="_blank" rel="noopener"
+        data-kind="plugin"
+        class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 flex gap-4 p-5 hover:-translate-y-0.5 hover:border-neutral-400 dark:hover:border-neutral-600 transition">
+        <img src="https://ps.w.org/edituno-live-frontend-block-editor/assets/icon-256x256.png" alt="" loading="lazy"
+            onerror="this.style.visibility='hidden'"
+            class="w-12 h-12 rounded-lg object-cover shrink-0 bg-neutral-100 dark:bg-neutral-800">
+        <div>
+            <div class="text-xs uppercase tracking-wide text-neutral-500">plugin</div>
+            <h3 class="font-medium">Edituno</h3>
+            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">Live frontend block editor.</p>
+            <p class="mt-2 text-xs text-neutral-500">New · 2025</p>
+        </div>
+    </a><a href="https://wordpress.org/themes/blogsia/" target="_blank" rel="noopener" data-kind="theme"
+        class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 flex gap-4 p-5 hover:-translate-y-0.5 hover:border-neutral-400 dark:hover:border-neutral-600 transition">
+        <img src="https://i0.wp.com/themes.svn.wordpress.org/blogsia/1.0.3/screenshot.png?w=160" alt="" loading="lazy"
+            onerror="this.style.visibility='hidden'"
+            class="w-12 h-12 rounded-lg object-cover shrink-0 bg-neutral-100 dark:bg-neutral-800">
+        <div>
+            <div class="text-xs uppercase tracking-wide text-neutral-500">theme</div>
+            <h3 class="font-medium">Blogsia</h3>
+            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">A clean blog theme.</p>
+            <p class="mt-2 text-xs text-neutral-500">60+ installs</p>
+        </div>
+    </a><a href="https://wordpress.org/themes/bioxlog/" target="_blank" rel="noopener" data-kind="theme"
+        class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 flex gap-4 p-5 hover:-translate-y-0.5 hover:border-neutral-400 dark:hover:border-neutral-600 transition">
+        <img src="https://i0.wp.com/themes.svn.wordpress.org/bioxlog/1.0/screenshot.png?w=160" alt="" loading="lazy"
+            onerror="this.style.visibility='hidden'"
+            class="w-12 h-12 rounded-lg object-cover shrink-0 bg-neutral-100 dark:bg-neutral-800">
+        <div>
+            <div class="text-xs uppercase tracking-wide text-neutral-500">theme</div>
+            <h3 class="font-medium">Bioxlog</h3>
+            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">A blog theme.</p>
+            <p class="mt-2 text-xs text-neutral-500">50+ installs</p>
+        </div>
+    </a></div>
+<script>
+    var on = "bg-neutral-900 text-white dark:bg-white dark:text-neutral-900".split(" "), off = "border border-neutral-300 dark:border-neutral-700".split(" ");
+    document.querySelectorAll(".f").forEach(function (b) {
+        b.onclick = function () {
+            document.querySelectorAll(".f").forEach(function (x) { x.classList.remove.apply(x.classList, on); x.classList.remove.apply(x.classList, off); x.classList.add.apply(x.classList, x === b ? on : off) });
+            document.querySelectorAll("#grid a").forEach(function (a) { a.style.display = (b.dataset.f === "all" || a.dataset.kind === b.dataset.f) ? "" : "none" })
+        }
+    });
+</script>
+
+{% endblock %}

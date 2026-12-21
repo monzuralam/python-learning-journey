@@ -1,0 +1,96 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <div class="w-full max-w-sm mx-auto">
+        <h1 class="text-3xl font-semibold tracking-tight">Welcome back</h1>
+        <p class="mt-2 text-neutral-600 dark:text-neutral-400">Log in to your account.</p>
+        <form id="login" novalidate
+              class="mt-8 space-y-5 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 p-6">
+            <div id="msg" role="alert" class="hidden text-sm rounded-lg px-3 py-2"></div>
+            <div>
+                <label for="email" class="block text-sm font-medium mb-1.5">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"
+                       class="w-full px-3 py-2.5 rounded-lg text-sm border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900 dark:focus:ring-white focus:border-transparent">
+                <p id="email-err" class="hidden mt-1 text-xs text-red-600 dark:text-red-400">Enter a valid email
+                    address.</p>
+            </div>
+            <div>
+                <div class="flex justify-between items-center mb-1.5">
+                    <label for="password" class="text-sm font-medium">Password</label>
+                    <a href="#"
+                       class="text-xs text-neutral-500 hover:text-neutral-900 dark:hover:text-white underline underline-offset-4">Forgot?</a>
+                </div>
+                <div class="relative">
+                    <input id="password" name="password" type="password" autocomplete="current-password"
+                           placeholder="••••••••"
+                           class="w-full px-3 py-2.5 rounded-lg text-sm border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-900 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900 dark:focus:ring-white focus:border-transparent pr-14">
+                    <button type="button" id="toggle" aria-label="Show password"
+                            class="absolute inset-y-0 right-0 px-3 text-xs text-neutral-500 hover:text-neutral-900 dark:hover:text-white">
+                        Show
+                    </button>
+                </div>
+                <p id="pw-err" class="hidden mt-1 text-xs text-red-600 dark:text-red-400">Password must be at least 8
+                    characters.</p>
+            </div>
+            <label class="flex items-center gap-2 text-sm text-neutral-600 dark:text-neutral-400">
+                <input type="checkbox" id="remember" class="rounded border-neutral-300 dark:border-neutral-700">
+                Remember me
+            </label>
+            <button type="submit" id="submit"
+                    class="w-full px-4 py-2.5 rounded-lg text-sm font-medium bg-neutral-900 text-white hover:bg-neutral-700 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200 transition disabled:opacity-60">
+                Log in
+            </button>
+        </form>
+        <p class="mt-6 text-sm text-center text-neutral-500">No account? <a href="contact.html"
+                                                                            class="underline underline-offset-4 hover:text-neutral-900 dark:hover:text-white">Get
+            in touch</a></p>
+    </div>
+    <script>
+        (function () {
+            var f = document.getElementById("login"), em = document.getElementById("email"),
+                pw = document.getElementById("password"),
+                msg = document.getElementById("msg"), btn = document.getElementById("submit");
+            document.getElementById("toggle").onclick = function () {
+                var s = pw.type === "password";
+                pw.type = s ? "text" : "password";
+                this.textContent = s ? "Hide" : "Show";
+                this.setAttribute("aria-label", s ? "Hide password" : "Show password")
+            };
+            try {
+                var saved = localStorage.getItem("login-email");
+                if (saved) {
+                    em.value = saved;
+                    document.getElementById("remember").checked = true
+                }
+            } catch (e) {
+            }
+
+            function flag(el, err, bad) {
+                err.classList.toggle("hidden", !bad);
+                el.setAttribute("aria-invalid", bad)
+            }
+
+            /*
+            f.onsubmit = function (e) {
+                e.preventDefault();
+                var okE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim()), okP = pw.value.length >= 8;
+                flag(em, document.getElementById("email-err"), !okE);
+                flag(pw, document.getElementById("pw-err"), !okP);
+                if (!okE || !okP) return;
+                try {
+                    if (document.getElementById("remember").checked) localStorage.setItem("login-email", em.value.trim()); else localStorage.removeItem("login-email")
+                } catch (e) {
+                }
+                btn.disabled = true;
+                btn.textContent = "Logging in…";
+
+                setTimeout(function () {
+                    btn.disabled = false;
+                    btn.textContent = "Log in";
+                    msg.className = "text-sm rounded-lg px-3 py-2 bg-amber-50 text-amber-800 dark:bg-amber-950 dark:text-amber-200";
+                    msg.textContent = "Demo only: no backend is connected yet, so nothing was sent.";
+                }, 700);
+            };*/
+        })();
+    </script>
+{% endblock %}

@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <div class="flex items-center gap-2 text-sm text-neutral-500 mb-6"><span class="relative flex h-2 w-2"><span
+            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60"></span><span
+            class="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span></span>WordPress Developer at
+        SoftLab
+    </div>
+    <div class="flex flex-col-reverse sm:flex-row sm:items-center sm:justify-between gap-6">
+        <div><h1 class="text-4xl sm:text-5xl font-semibold tracking-tight">Hi, I’m Monzur.</h1>
+            <p class="mt-4 text-lg text-neutral-600 dark:text-neutral-400 max-w-lg">I build WordPress plugins and
+                themes, and contribute to core, training and Bengali translations.</p></div>
+        <img src="https://secure.gravatar.com/avatar/2752e7934c5ad1aea0b1f3672b140c9edf8c2529418ec02956d77222c3048a6c?s=224&d=mm&r=g"
+             alt="Monzur Alam" class="w-24 h-24 rounded-full ring-4 ring-neutral-100 dark:ring-neutral-900">
+    </div>
+    <div class="mt-8 flex flex-wrap gap-3"><a href="projects.html"
+                                              class="inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium bg-neutral-900 text-white hover:bg-neutral-700 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200 transition">View
+        projects</a><a href="contact.html"
+                       class="inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition">Get
+        in touch</a></div>
+    <div class="mt-14 grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 p-4 text-center">
+            <div class="text-2xl font-semibold">4</div>
+            <div class="text-xs text-neutral-500 mt-1">Plugins</div>
+        </div>
+        <div class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 p-4 text-center">
+            <div class="text-2xl font-semibold">2</div>
+            <div class="text-xs text-neutral-500 mt-1">Themes</div>
+        </div>
+        <div class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 p-4 text-center">
+            <div class="text-2xl font-semibold">6</div>
+            <div class="text-xs text-neutral-500 mt-1">Core releases</div>
+        </div>
+        <div class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 p-4 text-center">
+            <div class="text-2xl font-semibold">45</div>
+            <div class="text-xs text-neutral-500 mt-1">Contributions / yr</div>
+        </div>
+    </div>
+    <div class="mt-14 flex items-end justify-between"><h2 class="text-lg font-semibold">Featured</h2><a
+            href="projects.html"
+            class="text-sm underline underline-offset-4 decoration-neutral-300 dark:decoration-neutral-600 hover:decoration-current">All
+        projects</a></div>
+    <div class="mt-4 grid sm:grid-cols-2 gap-4"><a href="https://wordpress.org/plugins/all-in-one-wp-sticky-anything/"
+                                                   target="_blank" rel="noopener" data-kind="plugin"
+                                                   class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 flex gap-4 p-5 hover:-translate-y-0.5 hover:border-neutral-400 dark:hover:border-neutral-600 transition">
+        <img src="https://ps.w.org/all-in-one-wp-sticky-anything/assets/icon-256x256.jpg" alt="" loading="lazy"
+             onerror="this.style.visibility='hidden'"
+             class="w-12 h-12 rounded-lg object-cover shrink-0 bg-neutral-100 dark:bg-neutral-800">
+        <div>
+            <div class="text-xs uppercase tracking-wide text-neutral-500">plugin</div>
+            <h3 class="font-medium">All-in-One Sticky Anything</h3>
+            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">Click to call, fixed widget, sticky header,
+                menu and sidebar.</p>
+            <p class="mt-2 text-xs text-neutral-500">1,000+ installs · 4.9★</p></div>
+    </a><a href="https://wordpress.org/plugins/ultimate-3d-testimonial-slider/" target="_blank" rel="noopener"
+           data-kind="plugin"
+           class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/50 flex gap-4 p-5 hover:-translate-y-0.5 hover:border-neutral-400 dark:hover:border-neutral-600 transition">
+        <img src="https://ps.w.org/ultimate-3d-testimonial-slider/assets/icon.svg" alt="" loading="lazy"
+             onerror="this.style.visibility='hidden'"
+             class="w-12 h-12 rounded-lg object-cover shrink-0 bg-neutral-100 dark:bg-neutral-800">
+        <div>
+            <div class="text-xs uppercase tracking-wide text-neutral-500">plugin</div>
+            <h3 class="font-medium">Ultimate 3D Testimonial Slider</h3>
+            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">Testimonial slider, list and grid
+                layouts.</p>
+            <p class="mt-2 text-xs text-neutral-500">30+ installs</p></div>
+    </a></div>
+    <h2 class="mt-14 text-lg font-semibold">Recent activity</h2>
+    <ul class="mt-4 space-y-3 text-sm">
+        <li class="flex gap-5"><span class="w-14 shrink-0 text-neutral-500">Nov 30</span><span>Updated and fixed “tested up to” 7.1 on a plugin</span>
+        </li>
+        <li class="flex gap-5"><span
+                class="w-14 shrink-0 text-neutral-500">Nov 30</span><span>Released version 1.0.1</span></li>
+        <li class="flex gap-5"><span
+                class="w-14 shrink-0 text-neutral-500">Oct 19</span><span>Released Edituno 1.0.0</span></li>
+        <li class="flex gap-5"><span class="w-14 shrink-0 text-neutral-500">Oct 16</span><span>Released Testimonial Slider 1.1.0</span>
+        </li>
+    </ul>
+    <p class="mt-3 text-xs text-neutral-500">From my <a
+            class="underline underline-offset-4 decoration-neutral-300 dark:decoration-neutral-600 hover:decoration-current"
+            href="https://profiles.wordpress.org/monzuralam/">WordPress.org profile</a>.</p>
+{% endblock %}
